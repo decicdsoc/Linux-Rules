@@ -24,4 +24,4 @@ The Sigma Linux rules are organized by log source type:
 - **network_connection**: Network activity detection rules
 - **process_creation**: Process execution monitoring rules
 
-Last updated: 2026-12-02 13:44:46 UTC
+Last updated: 2026-12-03 17:59:37 UTC
