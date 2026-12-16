@@ -12,9 +12,9 @@ This folder contains security detection rules for Linux systems collected from m
   - **sigma-process_creation-\*.yml**: Process creation rules
 
 ## Statistics
-- Elastic Linux rules: 386
+- Elastic Linux rules: 387
 - Sigma Linux rules: 211
-- **Total rule files: 597**
+- **Total rule files: 598**
 
 ## Rule Categories (from SigmaHQ)
 The Sigma Linux rules are organized by log source type:
@@ -24,4 +24,4 @@ The Sigma Linux rules are organized by log source type:
 - **network_connection**: Network activity detection rules
 - **process_creation**: Process execution monitoring rules
 
-Last updated: 2026-12-15 04:53:55 UTC
+Last updated: 2026-12-16 03:37:49 UTC
